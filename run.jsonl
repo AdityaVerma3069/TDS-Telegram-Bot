@@ -1,0 +1,26 @@
+{"type": "incoming", "chat_id": 7908223113, "text": "What is 15% of 200? Reply with ONLY this JSON: {\"answer\": , \"log_url\": \"...\"}", "timestamp": 1785400021.832206}
+{"type": "outgoing", "chat_id": 7908223113, "text": "{\"answer\": 30, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785400028.99217}
+{"type": "incoming", "chat_id": 7908223113, "text": "What is 15% of 245687? Reply with ONLY this JSON: {\"answer\": }", "timestamp": 1785400152.747238}
+{"type": "outgoing", "chat_id": 7908223113, "text": "{\"answer\": 36853.05, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785400160.5969214}
+{"type": "incoming", "chat_id": 7908223113, "text": "What is 15% of 245687? Reply with ONLY this JSON: {\"answer\": }", "timestamp": 1785404597.332156}
+{"type": "outgoing", "chat_id": 7908223113, "text": "{\"answer\": 36853.05, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785404600.9668465}
+{"type": "incoming", "chat_id": 7908223113, "text": "A company sold 120 laptops in January, 180 in February, and 300 in March. What is the average monthly sales? Reply with ONLY this JSON: {\"answer\":200}", "timestamp": 1785404777.3234842}
+{"type": "outgoing", "chat_id": 7908223113, "text": "{\"answer\": 200, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785404784.9178212}
+{"type": "incoming", "chat_id": 7908223113, "text": "A product originally costs \u00e2\u201a\u00b91250 and is discounted by 18%. What is the final price? Reply with ONLY this JSON: {\"answer\":1025}", "timestamp": 1785404785.7922404}
+{"type": "outgoing", "chat_id": 7908223113, "text": "{\"answer\": 1025, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785404789.6879885}
+{"type": "incoming", "chat_id": 7908223113, "text": "The numbers are 12, 18, 25, 30, and 40. What is their median? Reply with ONLY this JSON: {\"answer\":25}", "timestamp": 1785404790.2107291}
+{"type": "outgoing", "chat_id": 7908223113, "text": "{\"answer\": 25, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785404793.3955622}
+{"type": "incoming", "chat_id": 7908223113, "text": "A survey found 45 people preferred tea, 30 preferred coffee, and 25 preferred juice. What percentage preferred coffee? Reply with ONLY this JSON: {\"answer\":30}", "timestamp": 1785404793.9104767}
+{"type": "outgoing", "chat_id": 7908223113, "text": "{\"answer\": 30, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785404798.3279355}
+{"type": "incoming", "chat_id": 7908223113, "text": "A factory produced 480 items, of which 36 were defective. What is the defect rate as a percentage? Reply with ONLY this JSON: {\"answer\":7.5}", "timestamp": 1785404798.8226995}
+{"type": "outgoing", "chat_id": 7908223113, "text": "{\"answer\": 7.5, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785404802.0954802}
+{"type": "incoming", "chat_id": 7908223113, "text": "A student scored 78, 84, 91, 87, and 80. What is the average score? Reply with ONLY this JSON: {\"answer\":84}", "timestamp": 1785404802.6604214}
+{"type": "outgoing", "chat_id": 7908223113, "text": "{\"answer\": 84, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785404807.2562337}
+{"type": "incoming", "chat_id": 7908223113, "text": "The population of a town increased from 80000 to 92000. What was the percentage increase? Reply with ONLY this JSON: {\"answer\":15}", "timestamp": 1785404807.7526078}
+{"type": "outgoing", "chat_id": 7908223113, "text": "{\"answer\": 15, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785404811.5281014}
+{"type": "incoming", "chat_id": 7908223113, "text": "An investment of \u00e2\u201a\u00b950000 earns 8% simple interest for 3 years. What is the total amount after 3 years? Reply with ONLY this JSON: {\"answer\":62000}", "timestamp": 1785404812.0316684}
+{"type": "outgoing", "chat_id": 7908223113, "text": "{\"answer\": 62000, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785404816.7049677}
+{"type": "incoming", "chat_id": 7908223113, "text": "The values are 3, 7, 11, 15, 19, and 25. What is the arithmetic mean? Reply with ONLY this JSON: {\"answer\":13.333333333333334}", "timestamp": 1785404817.2070174}
+{"type": "outgoing", "chat_id": 7908223113, "text": "{\"answer\": 13.333333333333334, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785404822.3362021}
+{"type": "incoming", "chat_id": 7908223113, "text": "A car travels 180 km in 2.5 hours. What is its average speed in km/h? Reply with ONLY this JSON: {\"answer\":72}", "timestamp": 1785404823.1823666}
+{"type": "outgoing", "chat_id": 7908223113, "text": "{\"answer\": 72, \"log_url\": \"PASTE_YOUR_PUBLIC_LOG_URL_HERE\"}", "timestamp": 1785404825.902542}
